@@ -39,5 +39,11 @@ gap> cg := CosetGeometry(G, [Subgroup(G, [r1, r2, r3]), Subgroup(G, [r0, r2, r3]
 gap> IsFlagTransitiveGeometry(cg);
 false
 
+# and a flag-transitive rank-4 example: the Coxeter complex of S5
+gap> G := SymmetricGroup(5);; s := List([1..4], i -> (i, i+1));;
+gap> cg := CosetGeometry(G, List([1..4], i -> Subgroup(G, s{Difference([1..4], [i])})));;
+gap> IsFlagTransitiveGeometry(cg);
+true
+
 #
 gap> STOP_TEST("bugfix.tst", 1 );

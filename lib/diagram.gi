@@ -514,7 +514,7 @@ InstallMethod( IsFlagTransitiveGeometry, "for coset geometries",
     ## to the intersection of the orbits of the Gj on the trivial coset in the
     ## action of G on the right cosets of Ga.
 
-    local g, parabolics, rank, orbits, act, J, a, K, orb, int, left, right, i, j;
+    local g, parabolics, rank, orbits, rt, act, pt, J, a, K, orb, int, left, right, i, j;
 
     g := cg!.group;
     parabolics := cg!.parabolics;
@@ -523,10 +523,12 @@ InstallMethod( IsFlagTransitiveGeometry, "for coset geometries",
     ## orbits[i][j] is the orbit of Gj on the trivial coset of Gi, for i < j
     orbits := [];
     for i in [1..rank-2] do
-        act := FactorCosetAction(g, parabolics[i]);
+        rt := RightTransversal(g, parabolics[i]);
+        act := ActionHomomorphism(g, rt, OnRight);
+        pt := PositionCanonical(rt, One(g));
         orbits[i] := [];
         for j in [i+1..rank] do
-            orbits[i][j] := Set(Orbit(Image(act, parabolics[j]), 1));
+            orbits[i][j] := Set(Orbit(Image(act, parabolics[j]), pt));
         od;
     od;
 
