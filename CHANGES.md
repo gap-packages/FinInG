@@ -1,6 +1,6 @@
 This file describes changes in the FinInG package.
 
-## 1.5.6.1 (unreleased)
+## 1.5.7 (2026-12-08)
 
 - Add `PointsOfQuadraticVariety`, which `Points` now uses for quadratic
   varieties, computing the points via the associated polar space
@@ -9,6 +9,14 @@ This file describes changes in the FinInG package.
 - Make `SegreMapsFamily` and `SegreMapsType` global variables
 - Require GAP >= 4.12, as only that ships with a new enough cvec (#44)
 - Update the introduction and other parts of the manual
+- Fix `IsFlagTransitiveGeometry` for rank 4 or more, which reported some
+  geometries with several orbits on flags as flag-transitive
+- Support the checked and unchecked (`NC`) `PreImages` operations of
+  GAP 4.17
+- Rewrite the installation section of the manual for current GAP versions
+- Fix the LaTeX warnings about duplicate manual entries, and update the
+  authors' contact details
+- Make the test suite less dependent on GRAPE implementation details
 
 ## 1.5.6 (2023-07-27)
 
