@@ -1,0 +1,198 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+         "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en">
+<head>
+<title>GAP (FinInG) - Chapter 1: Introduction</title>
+<meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+<meta name="generator" content="GAPDoc2HTML" />
+<link rel="stylesheet" type="text/css" href="manual.css" />
+<script src="manual.js" type="text/javascript"></script>
+<script type="text/javascript">overwriteStyle();</script>
+</head>
+<body class="chap1"  onload="jscontent()">
+
+
+<div class="chlinktop"><span class="chlink1">Goto Chapter: </span><a href="chap0.html">Top</a>  <a href="chap1.html">1</a>  <a href="chap2.html">2</a>  <a href="chap3.html">3</a>  <a href="chap4.html">4</a>  <a href="chap5.html">5</a>  <a href="chap6.html">6</a>  <a href="chap7.html">7</a>  <a href="chap8.html">8</a>  <a href="chap9.html">9</a>  <a href="chap10.html">10</a>  <a href="chap11.html">11</a>  <a href="chap12.html">12</a>  <a href="chap13.html">13</a>  <a href="chap14.html">14</a>  <a href="chapA.html">A</a>  <a href="chapB.html">B</a>  <a href="chapC.html">C</a>  <a href="chapBib.html">Bib</a>  <a href="chapInd.html">Ind</a>  </div>
+
+<div class="chlinkprevnexttop">&nbsp;<a href="chap0.html">[Top of Book]</a>&nbsp;  <a href="chap0.html#contents">[Contents]</a>&nbsp;  &nbsp;<a href="chap0.html">[Previous Chapter]</a>&nbsp;  &nbsp;<a href="chap2.html">[Next Chapter]</a>&nbsp;  </div>
+
+<p id="mathjaxlink" class="pcenter"><a href="chap1_mj.html">[MathJax on]</a></p>
+<p><a id="X7DFB63A97E67C0A1" name="X7DFB63A97E67C0A1"></a></p>
+<div class="ChapSects"><a href="chap1.html#X7DFB63A97E67C0A1">1 <span class="Heading">Introduction</span></a>
+<div class="ContSect"><span class="tocline"><span class="nocss">&nbsp;</span><a href="chap1.html#X873C99678745ABAF">1.1 <span class="Heading">Philosophy</span></a>
+</span>
+</div>
+<div class="ContSect"><span class="tocline"><span class="nocss">&nbsp;</span><a href="chap1.html#X837E428E80B6049C">1.2 <span class="Heading">How to cite <strong class="pkg">FinInG</strong></span></a>
+</span>
+</div>
+<div class="ContSect"><span class="tocline"><span class="nocss">&nbsp;</span><a href="chap1.html#X87B5A1377BCABBD6">1.3 <span class="Heading">Overview of this manual</span></a>
+</span>
+</div>
+<div class="ContSect"><span class="tocline"><span class="nocss">&nbsp;</span><a href="chap1.html#X7EEBA9577BA68BA6">1.4 <span class="Heading">Getting and installing <strong class="pkg">FinInG</strong></span></a>
+</span>
+<div class="ContSSBlock">
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap1.html#X85BAAEC77FCB6CD9">1.4-1 <span class="Heading">Compiling the required packages</span></a>
+</span>
+<span class="ContSS"><br /><span class="nocss">&nbsp;&nbsp;</span><a href="chap1.html#X78F15DAE873084A5">1.4-2 <span class="Heading">Updating <strong class="pkg">FinInG</strong></span></a>
+</span>
+</div></div>
+<div class="ContSect"><span class="tocline"><span class="nocss">&nbsp;</span><a href="chap1.html#X83BC24CC831A2542">1.5 <span class="Heading">The Development Team</span></a>
+</span>
+</div>
+</div>
+
+<h3>1 <span class="Heading">Introduction</span></h3>
+
+<p><a id="X873C99678745ABAF" name="X873C99678745ABAF"></a></p>
+
+<h4>1.1 <span class="Heading">Philosophy</span></h4>
+
+<p><strong class="pkg">FinInG</strong> (pronunciation: [fɪnɪŋ]) is a package for computation in Finite Incidence Geometry. It provides users with the basic tools to work in various areas of finite geometry from the realms of projective spaces to the flat lands of generalised polygons. The algebraic power of GAP is employed, particularly in its facility with matrix and permutation groups.</p>
+
+<p>A sample making FinInG's pronunciation crystal clear can be found <a href="fining1.m4a">here</a>.</p>
+
+<p><a id="X837E428E80B6049C" name="X837E428E80B6049C"></a></p>
+
+<h4>1.2 <span class="Heading">How to cite <strong class="pkg">FinInG</strong></span></h4>
+
+<p>The development group of <strong class="pkg">FinInG</strong> welcomes contact with users. We are very interested in results obtained using <strong class="pkg">FinInG</strong>, so please tell us about the use of <strong class="pkg">FinInG</strong> in your research or teaching by sending an e-mail to <span class="URL"><a href="mailto:council@fining.org">council@fining.org</a></span>. We might refer to your work in the future. If your work is published, we ask you to cite <strong class="pkg">FinInG</strong> like a journal article or book.</p>
+
+<p>If you are using BibTeX, you can use the following BibTeX entry for the current <strong class="pkg">FinInG</strong> version:</p>
+
+
+<div class="example"><pre>
+@manual{fining,
+        Author = {Bamberg, John and Betten, Anton and Cara, Philippe and
+            De Beule, Jan and Lavrauw, Michel and Neunh\"offer, Max },
+        Key = {fining},
+        Title = {{FinInG -- Finite Incidence Geometry, Version 1.5.7}},
+        Url = {\verb+(https://github.com/gap-packages/FinInG)+},
+        Year = 2026}
+</pre></div>
+
+<p>Here is the bibliography entry produced by BibTeX (in bibliography style `alpha'), to be pasted directly inside the bibliography environment of your LaTeX document:</p>
+
+
+<div class="example"><pre>
+\bibitem[FinInG]{fining}
+J.~Bamberg, A.~Betten, {Ph}. Cara, J.~De~Beule, M.~Lavrauw, and
+  M.~Neunh\"offer.
+\newblock {\em Finite Incidence Geometry}.
+\newblock FInInG -- a {GAP} package, version 1.5.7, 2026.
+</pre></div>
+
+<p>When linking to FinInG from a web page you can use the link</p>
+
+
+<div class="example"><pre>
+&lt;a href="https://github.com/gap-packages/FinInG /a&gt;.
+</pre></div>
+
+<p><a id="X87B5A1377BCABBD6" name="X87B5A1377BCABBD6"></a></p>
+
+<h4>1.3 <span class="Heading">Overview of this manual</span></h4>
+
+<p>This chapter (section <a href="chap1.html#X7EEBA9577BA68BA6"><span class="RefLink">1.4</span></a>) describes the installation of the package. Chapter <a href="chap2.html#X7A489A5D79DA9E5C"><span class="RefLink">2</span></a> contains some extended examples to introduce the user to the basic functionality and philosophy to get started. Chapter <a href="chap3.html#X838ACF8A7F100A2B"><span class="RefLink">3</span></a> contains a rigorous description of the basic structures. This chapter can be omitted at first reading, since the set of consequent chapters is also self contained. Chapters <a href="chap4.html#X83BBAA668672A76D"><span class="RefLink">4</span></a>, <a href="chap5.html#X816FCFB683915E8A"><span class="RefLink">5</span></a> and <a href="chap6.html#X87BA55CB86B110EC"><span class="RefLink">6</span></a> deal with projective spaces, projective semilinear groups and polarities of projective spaces, respectively. In Chapter <a href="chap7.html#X7F96B1327C022A28"><span class="RefLink">7</span></a> the functionality for classical polar spaces is treated and in Chapter <a href="chap9.html#X7A63E8817A819046"><span class="RefLink">9</span></a> affine spaces and their groups are considered. <em>Geometry morphisms</em> between various geometries that are available in the package, are introduced and discussed in Chapter <a href="chap10.html#X876240A479A5717C"><span class="RefLink">10</span></a>. The final three chapters, <a href="chap11.html#X87EC44BF7F24486E"><span class="RefLink">11</span></a>, <a href="chap12.html#X7E1F10767D2A4D6A"><span class="RefLink">12</span></a>, and <a href="chap13.html#X8328AFAC7CF1EB1B"><span class="RefLink">13</span></a> explain the basic functionality which is provided for algebraic varieties (in projective or affine spaces), generalised polygons, of which several models can be constructed, and finally coset geometries and diagrams.</p>
+
+<p><a id="X7EEBA9577BA68BA6" name="X7EEBA9577BA68BA6"></a></p>
+
+<h4>1.4 <span class="Heading">Getting and installing <strong class="pkg">FinInG</strong></span></h4>
+
+<p><strong class="pkg">FinInG</strong> is part of the <strong class="pkg">GAP</strong> distribution, so it is already present in a standard <strong class="pkg">GAP</strong> installation. It requires the packages <strong class="pkg">cvec</strong>, <strong class="pkg">Forms</strong>, <strong class="pkg">GenSS</strong>, <strong class="pkg">GRAPE</strong> and <strong class="pkg">Orb</strong>, and <strong class="pkg">cvec</strong> in turn requires <strong class="pkg">IO</strong>. All of these are part of the <strong class="pkg">GAP</strong> distribution too. The required versions are listed in the file <code class="file">PackageInfo.g</code> of <strong class="pkg">FinInG</strong>.</p>
+
+<p><a id="X85BAAEC77FCB6CD9" name="X85BAAEC77FCB6CD9"></a></p>
+
+<h5>1.4-1 <span class="Heading">Compiling the required packages</span></h5>
+
+<p>Some of the required packages contain code that must be compiled:</p>
+
+
+<ul>
+<li><p><strong class="pkg">IO</strong> and <strong class="pkg">cvec</strong> must be compiled, otherwise <strong class="pkg">FinInG</strong> cannot be loaded.</p>
+
+</li>
+<li><p><strong class="pkg">GRAPE</strong> uses the program <code class="code">nauty</code> to compute automorphism groups of graphs. <strong class="pkg">FinInG</strong> relies on this for the collineation groups of generalised polygons (see Chapter <a href="chap12.html#X7E1F10767D2A4D6A"><span class="RefLink">12</span></a>) and for <code class="file">AutGroupIncidenceStructureWithNauty</code> and <code class="file">IsIsomorphicIncidenceStructureWithNauty</code>.</p>
+
+</li>
+<li><p><strong class="pkg">Orb</strong> works without compilation, but its compiled part makes it faster.</p>
+
+</li>
+</ul>
+<p>The <strong class="pkg">GAP</strong> installer for Windows contains compiled versions of these packages, so no further steps are needed there. On Linux, macOS and other UNIX-like systems, use the script <code class="file">BuildPackages.sh</code> that comes with <strong class="pkg">GAP</strong>. Run it from the <code class="file">pkg</code> directory of your <strong class="pkg">GAP</strong> installation; when given package directories as arguments, it compiles only those:</p>
+
+
+<div class="example"><pre>
+cd /path/to/gap/pkg
+../bin/BuildPackages.sh io* cvec* orb* grape*
+</pre></div>
+
+<p>Afterwards, start <strong class="pkg">GAP</strong> and load <strong class="pkg">FinInG</strong>. The output should end as follows.</p>
+
+
+<div class="example"><pre>
+<span class="GAPprompt">gap&gt;</span> <span class="GAPinput">LoadPackage("fining");</span>
+...
+---------------------------------------------------------------------
+             ______________       ________      _________
+             ___  ____/__(_)__________  _/________  ____/
+             __  /_   __  /__  __ __  / __  __   / __
+             _  __/   _  / _  / / /_/ /  _  / / / /_/ /
+             /_/      /_/  /_/ /_//___/  /_/ /_/____/
+---------------------------------------------------------------------
+Loading  FinInG 1.5.7 (Finite Incidence Geometry)
+by John Bamberg (https://johnbamberg.github.io)
+   Anton Betten (https://www.math.colostate.edu/~betten)
+   Philippe Cara (https://wids.research.vub.be/nl/philippe-cara)
+   Jan De Beule (https://wids.research.vub.be/en/node/149)
+   Michel Lavrauw (https://mlavrauw.github.io)
+   Max Neunhoeffer
+For help, type: ?FinInG
+---------------------------------------------------------------------
+true
+</pre></div>
+
+<p>If <code class="code">LoadPackage</code> returns <code class="keyw">fail</code> instead, enter <code class="code">SetInfoLevel(InfoPackageLoading, 4);</code> and load the package again to see which requirement is missing.</p>
+
+<p><a id="X78F15DAE873084A5" name="X78F15DAE873084A5"></a></p>
+
+<h5>1.4-2 <span class="Heading">Updating <strong class="pkg">FinInG</strong></span></h5>
+
+<p>New releases of <strong class="pkg">FinInG</strong> are included in new releases of <strong class="pkg">GAP</strong>, and are also available from <span class="URL"><a href="https://github.com/gap-packages/FinInG/releases">https://github.com/gap-packages/FinInG/releases</a></span>. To use a newer release with an existing <strong class="pkg">GAP</strong> installation, unpack its archive in the <code class="file">pkg</code> subdirectory of your user <strong class="pkg">GAP</strong> root directory, which is given by <code class="code">GAPInfo.UserGapRoot</code> (see <a href="https://docs.gap-system.org/doc/ref/chap9.html#X7A4973627A5DB27D"><span class="RefLink">Reference: GAP Root Directories</span></a>). If several versions of a package are installed, <strong class="pkg">GAP</strong> loads the newest one that can be loaded. The <strong class="pkg">PackageManager</strong> package can download and install releases into this directory for you.</p>
+
+<p><a id="X83BC24CC831A2542" name="X83BC24CC831A2542"></a></p>
+
+<h4>1.5 <span class="Heading">The Development Team</span></h4>
+
+<p>This is the development team (without Anton), meeting in St. Andrews in September 2008, from left to right: Philippe Cara, Michel Lavrauw, Max Neunhöffer, Jan De Beule and John Bamberg.</p>
+
+<p><img src="./graphics/devteamstasep08.jpg"></img></p>
+
+<p>The development team meeting again (without Anton and Max), now in Vicenza in april 2011. from left to right: Michel Lavrauw, John Bamberg, Philippe Cara, Jan De Beule.</p>
+
+<p><img src="./graphics/devteamvicapr11.jpg"></img></p>
+
+<p>Survivors of the first version of <strong class="pkg">FinInG</strong>, enjoying a trip to Chioggia, december 2011.</p>
+
+<p><img src="./graphics/devteamchidec11.jpg"></img></p>
+
+<p>The same survivors, staring at the destiny.</p>
+
+<p><img src="./graphics/devteamdestiny.jpg"></img></p>
+
+<p>Anton Betten, during a milestone meeting at the finite geometries conference in Irsee, september 2014.</p>
+
+<p><img src="./graphics/anton_irsee2014.jpg"></img></p>
+
+
+<div class="chlinkprevnextbot">&nbsp;<a href="chap0.html">[Top of Book]</a>&nbsp;  <a href="chap0.html#contents">[Contents]</a>&nbsp;  &nbsp;<a href="chap0.html">[Previous Chapter]</a>&nbsp;  &nbsp;<a href="chap2.html">[Next Chapter]</a>&nbsp;  </div>
+
+
+<div class="chlinkbot"><span class="chlink1">Goto Chapter: </span><a href="chap0.html">Top</a>  <a href="chap1.html">1</a>  <a href="chap2.html">2</a>  <a href="chap3.html">3</a>  <a href="chap4.html">4</a>  <a href="chap5.html">5</a>  <a href="chap6.html">6</a>  <a href="chap7.html">7</a>  <a href="chap8.html">8</a>  <a href="chap9.html">9</a>  <a href="chap10.html">10</a>  <a href="chap11.html">11</a>  <a href="chap12.html">12</a>  <a href="chap13.html">13</a>  <a href="chap14.html">14</a>  <a href="chapA.html">A</a>  <a href="chapB.html">B</a>  <a href="chapC.html">C</a>  <a href="chapBib.html">Bib</a>  <a href="chapInd.html">Ind</a>  </div>
+
+<hr />
+<p class="foot">generated by <a href="https://www.math.rwth-aachen.de/~Frank.Luebeck/GAPDoc">GAPDoc2HTML</a></p>
+</body>
+</html>
