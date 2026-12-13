@@ -225,8 +225,6 @@ AutoDoc := rec(
         DATE := ~.Date,
         YEAR := ~.Date{[7..10]},
     ),
-    MainPage := false,
-    TitlePage := false,
 ),
 
 ));
