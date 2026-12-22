@@ -7,8 +7,8 @@ your appropriate archive: Unix or Windows.
 distribution. The Windows archive contains precompiled binaries of the required packages,
 so in case of using the windows distribution, start GAP and go to step 6.
 
-3. Fining requires the package GAPDoc, genss, forms, grape, orb and cvec. All of them
-are part of the official GAP distribution. GAPDoc is loaded by default, forms and genss will do not require
+3. Fining requires the packages GAPDoc, genss, forms, grape, orb and cvec. All of them
+are part of the official GAP distribution. GAPDoc is loaded by default, forms and genss do not require
 compilation, and will be loaded automatically when loading FinInG. The packages orb, cvec, grape and io
 require compilation. Note that the io package is a requirement of orb and cvec.
 

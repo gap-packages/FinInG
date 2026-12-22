@@ -32,11 +32,11 @@ providing generic functionality to explore many finite incidence structures.
 
 Other good systems are available for incidence geometry but often focus on the efficient handling of particular cases, rather than on the generic approach which is central in \fining.
 We give some examples, where the comparison is by no means meant as a SWOT analysis of other systems, but just as an example
-explaining the \fining{} philosophy better. The system {\sf MAGMA} \cite{magma} is renown as a system for computational group theory. It contains
+explaining the \fining{} philosophy better. The system {\sf MAGMA} \cite{magma} is renowned as a system for computational group theory. It contains
 furthermore an implementation of projective planes, some substructures, coset geometries and related functionality. The computation
 of the automorphism group of a projective plane is done very efficiently, however, is always returned as a permutation group. The creation
 of a coset geometry is always based on permutation groups, which is very efficient, but which makes it more difficult for the user to 
-use e.g. matrix groups occurring from e.g. the automorphism group of a finite classical polar space as starting point to construct this geometry. For the student starting with finite incidence geometry, or the (experienced) researcher interested
+use e.g. matrix groups occurring from e.g. the automorphism group of a finite classical polar space as a starting point to construct this geometry. For the student starting with finite incidence geometry, or the (experienced) researcher interested
 in exploring a particular incidence structure using a computer, this approach might be a hurdle. 
 
 This explains the basic philosophy of \fining{}: to construct an incidence structure together with an automorphism group 
@@ -76,7 +76,7 @@ elements to an index set (i.e., every element has a ``type''). It satisfies the 
 An incidence structure without type function is in fact a multipartite graph where 
 the adjacency is the incidence (so with a loop on each vertex). Note that every element is incident with itself.
 Assume that $\cS$ is an incidence structure with a type function $t$ with range $T = \{1,\ldots,n\}$. Then we say that $\cS$ has rank $n$.
-A {\em flag} is a set $F$ of elements of $\cS$ such that every two elements contained in $F$ are incidence. Necessarily, 
+A {\em flag} is a set $F$ of elements of $\cS$ such that every two elements contained in $F$ are incident. Necessarily, 
 $F$ cannot contain two elements of the same type, so $F$ contains at most $n$ elements. We call a flag {\em maximal} when
 no element of $\cS$ is incident with all elements of $F$, unless it is contained already in $F$.
 
@@ -151,8 +151,8 @@ We follow \cite{BC13} for the definitions of incidence structure and incidence g
 consists of a set of elements, a symmetric relation on the elements and a type function from the set of 
 elements to an index set (i.e., every element has a ``type''). It satisfies the following axiom: (i) no two elements 
 of the same type are incident. An incidence structure without type function is in fact a multipartite graph where 
-the adjacency is the incidence (so with a loop on each vertex). The term geometry, or incidence geometry, is i
-nterpreted broadly in this package. Particularly, an incidence geometry is an incidence structure satisfying the 
+the adjacency is the incidence (so with a loop on each vertex). The term geometry, or incidence geometry, is interpreted
+broadly in this package. Particularly, an incidence geometry is an incidence structure satisfying the 
 following axiom: (ii) every maximal flag contains an element of each type. In graph terminology, this means that 
 every maximal clique contains an element of each type.
 

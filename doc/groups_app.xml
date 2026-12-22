@@ -26,7 +26,7 @@ and related topics.
 <Heading>Standard forms used to produce the finite classical groups.</Heading>
 
 An overview of operations is given that produce gram matrices to construct standard forms. The notion
-<E>standard form</E> is explained in Section <Ref Sect="can_standard"/>, in the context of
+of <E>standard form</E> is explained in Section <Ref Sect="can_standard"/>, in the context of
 canonical and standard polar spaces.
 
 <ManSection>
@@ -370,7 +370,7 @@ if <Alt Only="HTML">q = 5 mod 8 or q = 7 mod 8</Alt>
 <P/>
 There is no error message when asking for a hyperbolic, elliptic or parabolic type if the characteristic of the field <M>f</M> is even. In
 such a case, a matrix is returned, which is of course not suitable to create a bilinear form that corresponds with an orthogonal polar space.
-For this reason, <F>CanonicalGramMatrix</F> is not a operation designed for the user.
+For this reason, <F>CanonicalGramMatrix</F> is not an operation designed for the user.
 </Description>
 </ManSection>
 
@@ -396,7 +396,7 @@ the first number in <M>[0,1,...,q-2]</M> for which <Alt Only="HTML">x&lt;sup>2&l
 If <A>type</A> equals "parabolic", the Gram matrix returned will result in the quadratic form
 <Alt Only="HTML">x&lt;sub>1&lt;/sub>&lt;sup>2&lt;/sup>+x&lt;sub>2&lt;/sub>x&lt;sub>3&lt;/sub>+...
 + x&lt;sub>d-1&lt;/sub>x&lt;sub>d&lt;/sub></Alt><Alt Not="HTML"><M>x_1^2+x_2x_3 + \ldots x_{d-1}x_d</M></Alt><P/>
-This function is intended to be used only when the characteristic of <A>f</A> is two, but there is no error message is this is not the case.
+This function is intended to be used only when the characteristic of <A>f</A> is two, but there is no error message if this is not the case.
 For this reason, <F>CanonicalQuadraticForm</F> is not an operation designed for the user.
 </Description>
 </ManSection>
@@ -625,7 +625,7 @@ The generators of this group are described explicitly in <Cite Key="HVM"/>, Appe
 <Section Label="groups_app_basis">
 <Heading>Basis of the collineation groups</Heading>
 
-The <Package>GenSS</Package> uses a function <F>FindBasePointCandidates</F> taking a group as one of the arguments.
+<Package>GenSS</Package> uses a function <F>FindBasePointCandidates</F> taking a group as one of the arguments.
 From a geometrical point of view, it is straightforward to construct a basis for a collineation group for the action
 on projective points. 
 

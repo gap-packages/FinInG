@@ -41,7 +41,7 @@ Well known examples of <E>finite</E> polar spaces are the
 geometries attached to sesquilinear and quadratic forms of vector spaces over a
 finite field, these geometries are called the <E>finite classical polar
 spaces</E>. For a given sesquilinear, respectively quadratic, form <M>f</M>, the elements of the associated
-geometry are the totally isotropic, respectively totally singular, subspaces of the vectors space with relation
+geometry are the totally isotropic, respectively totally singular, subspaces of the vector space with relation
 to the form <M>f</M>. The treatment of the forms is done through the package <Package>Forms</Package>.
 <P/>
 From the axiomatic point of view, a polar space is a point-line geometry, and has 
@@ -79,7 +79,7 @@ of the field is odd, respectively even, a symmetric bilinear form is called
 orthogonal, respectively, pseudo. We do not consider the pseudo case, so we
 suppose that <M>f</M> is Hermitian, symplectic or orthogonal. The classical
 polar space associated with <M>f</M> is the incidence geometry whose elements
-are of the subspaces of &pgnq; whose underlying
+are the subspaces of &pgnq; whose underlying
 vector subspace is totally isotropic with relation to <M>f</M>. 
 We call a polar space <E>Hermitian</E>, respectively,
 <E>symplectic</E>, <E>orthogonal</E>, if the underlying sesquilinear form is
@@ -200,7 +200,7 @@ canonical similarity class. Hence a <E>standard</E> classical polar space is
 always a <E>canonical</E> classical polar space, a canonical polar space is determined
 by a standard form up to a constant factor.
 
-In the following table, we summaries the above information on polar spaces,
+In the following table, we summarise the above information on polar spaces,
 together with the standard forms that are chosen in
 <Package>FinInG</Package>. Note that <Alt Only="LaTeX"><M>\mathrm{Tr}</M></Alt><Alt Not="LaTeX">Tr</Alt> refers to the absolute trace map from
 &gfq; to &gfp;.
@@ -305,8 +305,8 @@ together with the standard forms that are chosen in
 </Table>
 We refer to Appendix <Ref Chap="groups_app"/> for information on the operations that construct gram matrices that are used to
 obtain the above standard forms.<P/>
-The <Package>FinInG</Package> provides a wealth of flexibility in constructing polar spaces. The user may choose a particular quadratic
-or sesquilinear form, but may also chose to construct polars spaces that have one of the above mentioned forms as underlying form.
+<Package>FinInG</Package> provides a wealth of flexibility in constructing polar spaces. The user may choose a particular quadratic
+or sesquilinear form, but may also choose to construct polar spaces that have one of the above mentioned forms as underlying form.
 Furthermore, <Package>FinInG</Package> will detect when necessary if the user-constructed polar space is canonical. This mechanism 
 gives the user complete flexibility while avoiding unnecessary computations when, for example, constructing the collineation group of a user-defined polar space.<P/>
 
@@ -390,7 +390,7 @@ The following operations are applicable on any classical polar space in <Package
 <Description>
 This attribute returns true when a polar space with a particular underlying form is canonical.
 The execution of this attribute on a general user constructed polar space needs to check the type
-of <A>ps</A>. The obtained extra information is stored automatically as attribute for <A>ps</A>, 
+of <A>ps</A>. The obtained extra information is stored automatically as an attribute for <A>ps</A>, 
 as can be noted by the different printing of <A>ps</A> before and after execution.
 <Example>
 <#Include SYSTEM "../examples/include/cps_iscanonicalps.include"> 
@@ -450,7 +450,7 @@ underlying projective space of the sesquilinear or quadratic form that defines <
 <Returns>the dimension of the ambient projective space of <A>ps</A></Returns>
 <Description>When <A>ps</A> is a polar space, an ambient projective space <M>P</M> is 
 uniquely defined and can be asked using <F>AmbientSpace</F>. This operation and
-its synonym <F>Dimension</F> returns the dimension of <M>P</M>.
+its synonym <F>Dimension</F> return the dimension of <M>P</M>.
 <Example>
 <#Include SYSTEM "../examples/include/cps_projectivedimension.include"> 
 </Example>
@@ -519,8 +519,8 @@ subspaces of finite classical polar spaces is done as in the projective space ca
 checks are implemented in the methods to check that the subspace of the vector space is totally isotropic.
 The empty subspace, also called the trivial subspace, which has dimension -1, corresponds with the zero dimensional 
 vector space of the underlying vector space of the ambient projective space of <M>P</M>, and is of course 
-totally isotropic. As such, is is considered as a subspace of a finite classical polar space in the mathematical 
-sense, but not as an element of the incidence geometry, and hence do in <Package>FinInG</Package>
+totally isotropic. As such, it is considered as a subspace of a finite classical polar space in the mathematical 
+sense, but not as an element of the incidence geometry, and hence does in <Package>FinInG</Package>
 not belong to the category <C>IsSubspaceOfClassicalPolarSpace</C>.
 
 <ManSection>
@@ -783,7 +783,7 @@ also performs the checking.
 <Section Label="polar:classicalgroups">
 <Heading>Projective Orthogonal/Unitary/Symplectic groups in <Package>FinInG</Package></Heading>
 
-The classical groups (apart from the general lines group), are the matrix groups that <E>respect</E>, in a certain
+The classical groups (apart from the general linear group), are the matrix groups that <E>respect</E>, in a certain
 way, a sesquilinear or quadratic form. We formally recall the definitions used in <Package>FinInG</Package>. These
 definitions are exactly the same as in <Package>Forms</Package>.<P/>
 
@@ -852,7 +852,7 @@ of <M>F</M>.
 
 Collineations of classical polar spaces are induced by semi-similarities of the underlying
 formed vector space, and vice versa, analogously by factoring out scalar matrices. The only exceptions
-are the two-dimensional unitary groups where the the full semi-similarity group can contain
+are the two-dimensional unitary groups where the full semi-similarity group can contain
 elements of its centre that are not scalars. In <Package>FinInG</Package>, the subgroups 
 corresponding with similarities and isometries are also implemented, including a <E>special</E> variant, 
 corresponding with the matrices having determinant

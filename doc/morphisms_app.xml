@@ -30,9 +30,9 @@ This appendix gives more (technical) information on the low level functions for 
 <Oper Name="ShrinkVec" Arg="f1, f2, v" Label="for two fields and a vector"/>
 <Returns>a vector</Returns>
 <Description>
-The argument <A>f2</A> is a subfield of <A>f1</A> and v is vector
-in a vector space <M>V</M> over <A>f2</A>. The second flavour Returns
-return the vector of length <M>d/t</M>, where <M>d=dim(V)</M>,
+The argument <A>f2</A> is a subfield of <A>f1</A> and v is a vector
+in a vector space <M>V</M> over <A>f2</A>. The second flavour returns
+the vector of length <M>d/t</M>, where <M>d=dim(V)</M>,
 and <M>t=[f1:f2]</M>. The first flavour uses the natural basis
 <F>Basis(AsVectorSpace(f2,f1))</F>. It is not checked whether
 <A>f2</A> is a subfield of <A>f1</A>, but it is checked whether
@@ -111,7 +111,7 @@ This operation relies on <F>BlownUpMat</F>.
 <Description>
 Blows up a <A>subspace</A> of a projective space with respect to the
 standard basis of the base field of <A>subspace</A> over the <A>subfield</A>, using field reduction and
-returns it a subspace of the projective space obtained from blowing up the ambient
+returns it as a subspace of the projective space obtained from blowing up the ambient
 projective space of <A>subspace</A> over the subfield.
 </Description>
 </ManSection>
@@ -121,7 +121,7 @@ projective space of <A>subspace</A> over the subfield.
 <Oper Name="IsDesarguesianSpreadElement" Arg="basis,subspace"/>
 <Returns>true or false</Returns>
 <Description>
-Checks wether the <A>subspace</A> is a subspace which is obtained from a blowing up a projective point using field reduction with respect to <A>basis</A>.
+Checks whether the <A>subspace</A> is a subspace which is obtained from blowing up a projective point using field reduction with respect to <A>basis</A>.
 </Description>
 </ManSection>
 
@@ -139,7 +139,7 @@ and relies on the following three operations.
 <Oper Name="QuadraticFormFieldReduction" Arg="qf1, f2, alpha" Label="for a quadratic form, a field and a field element"/>
 <Returns>a quadratic form</Returns>
 <Description>
-Let <M>f</M> be quadratic form determining a polar space over the field <M>L</M> This operation returns
+Let <M>f</M> be a quadratic form determining a polar space over the field <M>L</M> This operation returns
 the quadratic form <Alt Only="HTML noMathJax">T&lt;sub>&#945;&lt;/sub> &#8226; f &#8226; &#934; &lt;sup>-1&lt;/sup></Alt>
 <Alt Only="HTML MathJax"><M>T_{\alpha} \circ f \circ \Phi^{-1}</M></Alt>
 <Alt Not="HTML"><M>T_{\alpha} \circ f \circ \Phi^{-1}</M></Alt> over a subfield <M>K</M> of <M>L</M>, as explained
@@ -152,7 +152,7 @@ in Section <Ref Sect="polar_red"/>.
 <Oper Name="BilinearFormFieldReduction" Arg="bil11, f2, alpha" Label="for a bilinear form, a field and a field element"/>
 <Returns>a bilinear form</Returns>
 <Description>
-    Let <M>f</M> be bilinear form determining a polar space over the field <M>L</M> This operation returns
+    Let <M>f</M> be a bilinear form determining a polar space over the field <M>L</M> This operation returns
     the bilinear form <Alt Only="HTML noMathJax">T&lt;sub>&#945;&lt;/sub> &#8226; f &#8226; &#934; &lt;sup>-1&lt;/sup></Alt>
     <Alt Only="HTML MathJax"><M>T_{\alpha} \circ f \circ \Phi^{-1}</M></Alt>
     <Alt Not="HTML"><M>T_{\alpha} \circ f \circ \Phi^{-1}</M></Alt> over a subfield <M>K</M> of <M>L</M>, as explained
@@ -165,7 +165,7 @@ in Section <Ref Sect="polar_red"/>.
 <Oper Name="HermitianFormFieldReduction" Arg="hf1, f2, alpha" Label="for a hermitian form, a field and a field element"/>
 <Returns>a hermitian form</Returns>
 <Description>
-    Let <M>f</M> be bilinear form determining a polar space over the field <M>L</M> This operation returns
+    Let <M>f</M> be a bilinear form determining a polar space over the field <M>L</M> This operation returns
     the hermitian form <Alt Only="HTML noMathJax">T&lt;sub>&#945;&lt;/sub> &#8226; f &#8226; &#934; &lt;sup>-1&lt;/sup></Alt>
     <Alt Only="HTML MathJax"><M>T_{\alpha} \circ f \circ \Phi^{-1}</M></Alt>
     <Alt Not="HTML"><M>T_{\alpha} \circ f \circ \Phi^{-1}</M></Alt> over a subfield <M>K</M> of <M>L</M>, as explained
@@ -185,7 +185,7 @@ in Section <Ref Sect="polar_red"/>.
         <Description>
             The first operation can also take a matrix representing a line of &pg3q; as argument.
             No checks are performed in this case. It returns the plucker coordinates of the argument
-            as list of finite field elements. The second operation is the inverse of the first. No check
+            as a list of finite field elements. The second operation is the inverse of the first. No check
             is performed whether the argument represents a point of the correct hyperbolic quadric. Both operations
             are to be used internally only.
         </Description>

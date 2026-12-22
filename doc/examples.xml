@@ -68,8 +68,8 @@ The operation <F>UnderlyingObject</F> simply returns this underlying object. For
 vectors or sub vector spaces, the underlying objects are a vector or a matrix. To represent these 
 objects and to do very efficient orbit calculations under groups, we use the <Package>cvec</Package>. 
 This can be noted when applying <F>UnderlyingObject</F>. The operation <F>Unpack</F> simply converts
-the cvec objects into GAP vectors and matrices. The example also illustrates how the underlying object
-of an element of an affine spaces looks like.
+the cvec objects into GAP vectors and matrices. The example also illustrates what the underlying object
+of an element of an affine space looks like.
 <Example>
 <#Include SYSTEM "../examples/include/examples_underlyingobject.include">
 </Example>
@@ -93,7 +93,7 @@ Detailed information can be found in Section <Ref Sect="can_standard"/>.
 <Heading>Some collineation groups</Heading>
 In principle, the full group of collineations of almost any incidence structure can be computed in 
 <Package>FinInG</Package>. Mathematically, this is almost obvious for projective spaces and affine spaces.
-For classical polar spaces, the particular forms plays a role. The coordinate change capabilities of the 
+For classical polar spaces, the particular forms play a role. The coordinate change capabilities of the 
 package <Package>forms</Package>, together with the standard theory (see <Cite Key="KleidmanLiebeck"/>), ensure
 that the full collineation group of a classical polar space can be relatively easily obtained. The computation
 of the full collineation group of particular incidence structures, such as generalised polygons, may rely on
@@ -110,8 +110,8 @@ maps, they consist of a matrix together with a field automorphism.
 <Section>
 <Heading>Some objects with interesting combinatorial properties</Heading>
 
-The examples here are meant to give a flavour of how to explore geometrical objects from different point
-of views.
+The examples here are meant to give a flavour of how to explore geometrical objects from different points
+of view.
 
 <Subsection>
 <Heading>The Tits ovoid</Heading>
@@ -173,7 +173,7 @@ symmetric group on six elements.
 A geometry morphism in <Package>FinInG</Package> is a map between (a subset of) the elements
 of one geometry to (a subset of) the elements of a second geometry, preserving the incidence.
 Geometry morphisms are not necessarily type preserving. This section is meant to illustrate,
-in a non exhaustive way the basis philosophy behind geometry morphisms in <Package>FinInG</Package>.
+in a non exhaustive way the basic philosophy behind geometry morphisms in <Package>FinInG</Package>.
 
 <Subsection>
 <Heading>Isomorphic polar spaces</Heading>
@@ -204,7 +204,7 @@ automorphism <M>g</M> of <M>S</M>, we have
 
 <Subsection>
 <Heading>Klein correspondence</Heading>
-The Klein correspondence is well known. The user may define its own hyperbolic quadric
+The Klein correspondence is well known. The user may define their own hyperbolic quadric
 as range for the geometry morphism in <Package>FinInG</Package>. Note that more is possible
 than illustrated in the elementary example, see Section <Ref Sect="sec:klein"/>.
 <Example>
@@ -236,8 +236,8 @@ the form <M>f</M> over this field extension. This is an interesting tool to cons
 
 <Subsection>
 <Heading>Embedding by field reduction</Heading>
-Field reduction is a power full tool to embed low dimensional projective (and polar spaces)
-over a field <M>K</M> in to high dimensional spaces over a subfield of <M>K</M>. The mathematics behind
+Field reduction is a powerful tool to embed low dimensional projective (and polar spaces)
+over a field <M>K</M> into high dimensional spaces over a subfield of <M>K</M>. The mathematics behind
 field reduction is explained in sections <Ref Sect="proj_red"/> and <Ref Sect="polar_red"/>.
 The examples here show the use of these embeddings to construct a regular spread of a projective space
 and a so-called Hermitian spread of a hyperbolic quadric.
@@ -282,7 +282,7 @@ and how <F>ElementToElement</F> can be used to embed an element in another geome
 
 <Subsection>
 <Heading>The split Cayley hexagon</Heading>
-The split Cayley hexagon is one the well known classical generalised hexagons that are obtained using a triality of
+The split Cayley hexagon is one of the well known classical generalised hexagons that are obtained using a triality of
 the hyperbolic quadric in 7 dimensions. This example shows some basic properties of this geometry.
 <Example>
 <#Include SYSTEM "../examples/include/examples_splitcayley.include"> 
@@ -291,7 +291,7 @@ the hyperbolic quadric in 7 dimensions. This example shows some basic properties
 
 <Subsection>
 <Heading>An (apartment of) a building of type <M>E_6</M></Heading>
-This example shows the constructions of an incidence geometry whose automorphism group is an exceptional
+This example shows the construction of an incidence geometry whose automorphism group is an exceptional
 group of type <M>E_6</M>. The construction is done as a coset geometry. This example also illustrates how
 to get a diagram of such a coset geometry.
 <Example>
@@ -350,7 +350,7 @@ the associated BLT-set is a conic.
 <Heading>Two ways to construct a flock generalised quadrangle from a Kantor-Knuth semifield q-clan</Heading>
 
 We will construct an elation generalised quadrangle directly from the <E>Kantor-Knuth semifield q-clan</E>
-and also via its corresponding BLT-set. The q-clan in question here are the set of matrices <Alt Not="HTML"><M>C_t</M></Alt><Alt
+and also via its corresponding BLT-set. The q-clan in question here is the set of matrices <Alt Not="HTML"><M>C_t</M></Alt><Alt
 Only="HTML">C&lt;sub>t&lt;/sub></Alt> of the form
 
 <Alt Only="HTML">

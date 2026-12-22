@@ -198,7 +198,7 @@ component in the representation.
 </Description>
 </ManSection>!-->
 
-These are the different type of actions on projective spaces in <Package>FinInG</Package>, and they naturally 
+These are the different types of actions on projective spaces in <Package>FinInG</Package>, and they naturally 
 give rise to the following distinct categories and representations. Note that these categories and representations 
 are to be considered on a non-user level. Below we describe all user construction methods that hide nicely these
 technical details.
@@ -250,10 +250,10 @@ component in the representation.!-->
 <Filt Name="IsProjectivity" Type="Property"/>
 <Description>
 <C>IsProjectivity</C> is a property.
-Projectivities are the elements of &pglnplus1q;. Every element belonging to <C>IsProjGrpEl</C> is by construction a projectivity. If <C>IsProjectivity</C> is applied to a an element
+Projectivities are the elements of &pglnplus1q;. Every element belonging to <C>IsProjGrpEl</C> is by construction a projectivity. If <C>IsProjectivity</C> is applied to an element
 belonging to <C>IsProjGrpElWithFrob</C>, then it verifies whether the
 underlying field automorphism is the identity.
-If <C>IsProjectivity</C> is applied to a an element
+If <C>IsProjectivity</C> is applied to an element
 belonging to <C>IsProjGrpElWithFrobWithPSIsom</C>, 
 then it verifies whether the
 underlying field automorphism is the identity, and whether the projective
@@ -270,7 +270,7 @@ semilinear maps, and the correlations of a projective space.
 <Heading>Collineations of projective spaces</Heading>
 <Filt Name="IsCollineation" Type="Property"/>
 <Description>
-<C>IsCollineation</C> is property. All elements of &pgammalnplus1q; are collineations, and therefore all
+<C>IsCollineation</C> is a property. All elements of &pgammalnplus1q; are collineations, and therefore all
 elements belonging to <C>IsProjGrpElWithFrob</C> are collineations.
 But also a projectivity is a collineation, as well as an element belonging
 to <C>IsProjGrpElWithFrobWithPSIsom</C> with projective space isomorphism equal to the identity, is a collineation.
@@ -286,10 +286,10 @@ to <C>IsProjGrpElWithFrobWithPSIsom</C> with projective space isomorphism equal 
 <Filt Name="IsStrictlySemilinear" Type="Property"/>
 <Description>
 <C>IsStrictlySemilinear</C> is a property that checks whether a given
-collineation has a nontrivial underlying field automorphisms,
+collineation has a nontrivial underlying field automorphism,
 i.e. whether the element belongs to &pgammalnplus1q;, but not to &pglnplus1q;.
 
-If <C>IsStrictlySemilinear</C> is applied to a an element
+If <C>IsStrictlySemilinear</C> is applied to an element
 belonging to <C>IsProjGrpElWithFrobWithPSIsom</C>, 
 then it verifies whether the
 underlying field automorphism is different from the identity, 
@@ -575,7 +575,7 @@ group of special projectivities &pslnplus1q; of the projective space &pgnq;.
 <Filt Name="IsProjectivityGroup" Type="Property"/>
 <Description>
 <C>IsProjectivityGroup</C> is a property, which subgroups of
-a the <C>CollineationGroup</C> or a <C>CorrelationCollineationGroup</C> of
+the <C>CollineationGroup</C> or a <C>CorrelationCollineationGroup</C> of
 a projective space might have. It checks whether the generators are projectivities. Of course <C>ProjectivityGroup</C> has
 this property.
 </Description>
@@ -585,7 +585,7 @@ this property.
 <Filt Name="IsCollineationGroup" Type="Property"/>
 <Description>
 <C>IsCollineationGroup</C> is a property, which subgroups of
-a the <C>CorrelationCollineationGroup</C> of a projective space might have.
+the <C>CorrelationCollineationGroup</C> of a projective space might have.
 It checks whether the generators are collineations. Of course <C>ProjectivityGroup</C> and <C>CollineationGroup</C> have
 this property.
 </Description>
@@ -640,7 +640,7 @@ correlation group.
 <ManSection>
 <Func Name="Embedding" Arg="coll, corr"/>
 <Description>
-Let <A>coll</A> be a the full collineation group of a projective space, and <A>corr</A> its full correlation
+Let <A>coll</A> be the full collineation group of a projective space, and <A>corr</A> its full correlation
 group. <Package>FinInG</Package> provides a method for this operation <F>Embedding</F>, returning the natural embedding
 from <A>coll</A> into <A>corr</A>. Remark that only an embedding of a collineation group into a correlation group with exactly the
 same underlying projective space is possible.
@@ -666,7 +666,7 @@ collineation group, or the correlation group.
 
 <Section Label="projgroup_actions">
 <Heading>Projective group actions</Heading>
-In this section we give more detailed about the actions
+In this section we give more detail about the actions
 that are used in <Package>FinInG</Package> for projective groups.
 Consider the projective space &pgnq;. As described in Chapter <Ref
 Chap="projective_spaces"/>, a point of &pgnq; is represented by a row
@@ -700,7 +700,7 @@ dimension completely.
 <Description>
 This is a global function that returns the action of an element <A>el</A> of the collineation group on a subspace <A>subspace</A> of a projective space.
 <Par/><B>IMPORTANT:</B> This function should only be used for objects <A>el</A> in the category <C>IsProjGrpElWithFrob</C>!
-This is because this function does not check whether <A>el</A> is a correlation or a collineation. So when <A>el</A> is a object in the category <C>IsProjGrpElWithFrobWithPSIsom</C>, and <A>el</A> is a correlation (i.e. the associated PSIsom is NOT the identity) then this action will not give the image of the <A>subspace</A> under the correlation <A>el</A>. For the action of an object <A>el</A> in the category <C>IsProjGrpElWithFrobWithPSIsom</C>, the action <Ref Func="OnProjSubspacesExtended"/> should be used. 
+This is because this function does not check whether <A>el</A> is a correlation or a collineation. So when <A>el</A> is an object in the category <C>IsProjGrpElWithFrobWithPSIsom</C>, and <A>el</A> is a correlation (i.e. the associated PSIsom is NOT the identity) then this action will not give the image of the <A>subspace</A> under the correlation <A>el</A>. For the action of an object <A>el</A> in the category <C>IsProjGrpElWithFrobWithPSIsom</C>, the action <Ref Func="OnProjSubspacesExtended"/> should be used. 
 <Example>
 <#Include SYSTEM "../examples/include/projgroups_onprojsubspaces.include"> 
 </Example>
@@ -859,7 +859,7 @@ identity mapping is returned.
 <Oper Name="ProjectiveElationGroup" Arg="axis" Label="for an axis"/>
 <Returns>A group of elations</Returns>
 <Description>
-The first version returns the group of elations with with given axis <A>axis</A> and centre <A>centre</A>. 
+The first version returns the group of elations with given axis <A>axis</A> and centre <A>centre</A>. 
 It is checked whether <A>centre</A> belongs to <A>axis</A>. The second version returns the group of elations 
 with given axis <A>axis</A>. 
 <Example>
@@ -888,7 +888,7 @@ identity mapping is returned.
 
 <ManSection>
 <Oper Name="ProjectiveHomologyGroup" Arg="axis,centre"/>
-<Returns>the group of homologies with with given axis <A>axis</A> and centre <A>centre</A>.</Returns>
+<Returns>the group of homologies with given axis <A>axis</A> and centre <A>centre</A>.</Returns>
 <Description>
 It is checked whether <A>centre</A> does not belong to <A>axis</A>. 
 <Example>

@@ -119,7 +119,7 @@ Furthermore, we provide a method for <F>PolarSpace</F> taking as an argument a p
 <Returns>a hermitian variety in a projective space</Returns>
 <Description>
 For the first two methods, the argument <A>pg</A> is a projective space, <A>pring</A> is a polynomial ring,
-and <A>pol</A> is polynomial. 
+and <A>pol</A> is a polynomial. 
 
 For the third and fourth variations, the argument <A>n</A> is an integer, 
 the argument <A>F</A> is a finite field, and the argument <A>q</A> is a prime power. 
@@ -264,7 +264,7 @@ If the argument <A>var</A> is a <Ref Oper="HermitianVariety"/>, this returns the
 <ManSection>
 <Oper Name="PolarSpace" Arg="var" Label="for an algebraic variety"/>
 <Description>
-the argument <A>var</A> is a projective algebraic variety. When its list of defining polynomial contains exactly one polynomial,
+the argument <A>var</A> is a projective algebraic variety. When its list of defining polynomials contains exactly one polynomial,
 depending on its degree, the operation <F>QuadraticFormByPolynomial</F> or <F>HermitianFormByPolynomial</F> is used to compute
 a quadratic form or a hermitian form. These operations check whether this is possible, and produce an error message if not. If the
 conversion is possible, then the appropriate polar space is returned.
@@ -325,7 +325,7 @@ A <A>geometry map</A> is a map from a set of elements of a geometry to a set of 
 <Oper Name="ImagesSet" Arg="gm,elms"/>
     <Returns>the image of a subset of the source under a geometry map</Returns>
     <Description>
-        The argument <A>gm</A> is a geometry map, the elements <A>elms</A> is a subset of the <Ref Oper="Source"/> of the geometry map <A>gm</A>.
+        The argument <A>gm</A> is a geometry map, the elements <A>elms</A> are a subset of the <Ref Oper="Source"/> of the geometry map <A>gm</A>.
    </Description>
 </ManSection>
 <ManSection>

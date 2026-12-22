@@ -23,7 +23,7 @@ spaces.
 <Chapter Label="polaritiesofps">
 <Heading>Polarities of Projective Spaces</Heading>
 
-A <E>polarity</E> of a incidence structure is
+A <E>polarity</E> of an incidence structure is
 an incidence reversing, bijective, and involutory map on the elements of the
 incidence structure. It is well known that every polarity of a projective space
 is just an involutory correlation of the projective space. The construction of
@@ -93,7 +93,7 @@ element with underlying subspace <Alt Not="HTML"><M>\alpha^{\perp}</M></Alt>
 i.e. the subspace of <M>V(n+1,q)</M> orthogonal to <M>\alpha</M> with
 respect to the form <M>f</M>. It is clear that
 this induced map is a polarity of &pgnq;. Also the converse is true,
-with any polarity of &pgnq; corresponds a sesquilinear form on
+to any polarity of &pgnq; corresponds a sesquilinear form on
 <M>V(n+1,q)</M>. The above classification of polarities of &pgnq; follows
 from the classification of sesquilinear forms on <M>V(n+1,q)</M>. For more
 information, we refer to <Cite Key="HirschfeldThas"/> and <Cite
@@ -128,7 +128,7 @@ induce a polarity.
 <Description>The underlying correlation of
 the projective space is constructed using matrix <A>mat</A>, field
 automorphism <A>frob</A>, <A>f</A> and the standard duality of the projective space. It is
-checked whether the <A>mat</A> satisfies the necessary conditions to 
+checked whether <A>mat</A> satisfies the necessary conditions to 
 induce a polarity, and whether <A>frob</A> is a non-trivial involutory field
 automorphism. The second operation only needs the arguments <A>mat</A> and
 <A>f</A> to construct a hermitian polarity of a projective space, provided the
