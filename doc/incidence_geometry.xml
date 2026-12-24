@@ -167,7 +167,7 @@ be demonstrated through examples in the appropriate chapters.<P/>
 In the example we consider the so-called doubling of the smallest generalised quadrangle: the points of the
 incidence structure are the points and the lines of the GQ, the lines of the incidence structure are
 all the point-line flags of the GQ. The incidence is the natural one. It is then checked that diameter and girth
-of the incidence graph are 8 and 16 respectively, which makes that the incidence structure is a generalised
+of the incidence graph are 8 and 16 respectively, which means that the incidence structure is a generalised
 octagon.
 <Example>
 <#Include SYSTEM "../examples/include/incgeom_incgraph.include">
@@ -208,8 +208,8 @@ with an exception for <C>IsSubspaceOfClassicalPolarSpace</C>, which is a subcate
 <Description>
 An element of an incidence structure has a type and an underlying object. E.g. a line of a projective
 space is determined by a two dimensional sub vector space, which is determined by a basis. Elements of
-incidence structure can also be objects representing elements of other incidence structures, as is e.g.
-the case in the example of <Ref Sect="oper:incidencestructure"/>. The examples shows the underlying objects
+incidence structures can also be objects representing elements of other incidence structures, as is e.g.
+the case in the example of <Ref Sect="oper:incidencestructure"/>. The example shows the underlying objects
 of elements of three totally different incidence geometries.
 <Example>
 <#Include SYSTEM "../examples/include/incgeom_underlyingobject.include">
@@ -306,7 +306,7 @@ structures constructed using <F>Incidence Structure</F>.
 <Description>
 For geometries in <C>IsLieGeometry</C>, <C>IsAffineSpace</C>, and <C>IsGeneralisedPolygon</C>,
 the elements of type 1,2,3,4 respectively are called usually points, lines, planes, solids, respectively.
-These methods are, for such geometries, are shortcuts to <F>ElementsOfIncidenceStructure(inc,j)</F>, with <A>j</A>
+These methods are, for such geometries, shortcuts to <F>ElementsOfIncidenceStructure(inc,j)</F>, with <A>j</A>
 equal to 1,2,3,4, respectively.
 <Example>
 <#Include SYSTEM "../examples/include/incgeom_short.include"> 
@@ -425,7 +425,7 @@ whether a given flag is empty.
 <Oper Name="ElementsOfFlag" Arg="flag"/>
 <Returns>a list of elements</Returns>
 <Description>
-This operations simply returns the list of elements that define <A>flag</A>
+This operation simply returns the list of elements that define <A>flag</A>
 <Example>
 <#Include SYSTEM "../examples/include/incgeom_elementsofflag.include">
 </Example>
@@ -436,7 +436,7 @@ This operations simply returns the list of elements that define <A>flag</A>
 <Attr Name="Rank" Arg="flag" Label="for a flag"/>
 <Returns>an integer</Returns>
 <Description>
-This operations returns the number of elements that define <A>flag</A>
+This operation returns the number of elements that define <A>flag</A>
 <Example>
 <#Include SYSTEM "../examples/include/incgeom_rankofflag.include">
 </Example>
@@ -458,7 +458,7 @@ This operations returns the number of elements that define <A>flag</A>
 <Attr Name="AmbientGeometry" Arg="flag" Label="for a flag"/>
 <Returns>an incidence structure</Returns>
 <Description>
-This operations returns the ambient geometry of the <A>flag</A>
+This operation returns the ambient geometry of the <A>flag</A>
 <Example>
 <#Include SYSTEM "../examples/include/incgeom_sizeofflag.include">
 </Example>
@@ -467,9 +467,9 @@ This operations returns the ambient geometry of the <A>flag</A>
 
 <ManSection>
 <Oper Name="Type" Arg="flag" Label="for a flag"/>
-<Returns>an list of integers</Returns>
+<Returns>a list of integers</Returns>
 <Description>
-This operations returns the list of types of the elements defining <A>flag</A>
+This operation returns the list of types of the elements defining <A>flag</A>
 <Example>
 <#Include SYSTEM "../examples/include/incgeom_typeofflag.include">
 </Example>
@@ -584,7 +584,7 @@ In several situations, it can be useful to compute a complete list of objects sa
 To list all elements of a given type of an incidence structure, is a typical example. <Package>FinInG</Package> 
 provides functionality that is common in GAP for this purpose.<P/>
 In <Package>FinInG</Package>, typically a list of all elements satisfying a property, e.g. all points of
-a projective space, are represented by a GAP object that is a <E>collection</E>. The word 'collection' is important here.
+a projective space, is represented by a GAP object that is a <E>collection</E>. The word 'collection' is important here.
 E.g. subspaces of a vector space are not calculated on calling <F>Subspaces</F>,
 rather primitive information is stored in an <F>IsComponentObjectRep</F>.
 So for example
@@ -598,7 +598,7 @@ Subspaces( ( GF(31)^5 ), 1 )
 
 For a given collection <A>C</A>, one can use the GAP function <F>List</F>
 to compute all objects in the collection <A>C</A>. Such a list can be
-used to iterate over all objects in the list. However, if one needs only few random
+used to iterate over all objects in the list. However, if one needs only a few random
 objects from <A>C</A>, or if one needs to iterate over the list of objects until a certain
 condition is satisfied, it can be highly inefficient to first compute all these objects.
 Therefore iterators and enumerators come into the picture.<P/>
@@ -691,13 +691,13 @@ the operation <F>List</F>.
 <Filt Name="IsClassicalPolarSpace" Type="Category" Label="subcategory of IsLieGeometry"/>
 <Description>
 In <Package>FinInG</Package>, a <E>Lie geometry</E> <M>G</M> refers to a geometry whose automorphism group
-is a (subgroup of a) group of Lie type. Generally spoken, one could say that a Lie geometry
+is a (subgroup of a) group of Lie type. Generally speaking, one could say that a Lie geometry
 is an incidence geometry, such that each element of type <M>i</M> is represented by a sub space
 of dimension <M>i+1</M> of a vector space <M>V</M>. The projective space <M>P</M> associated with <M>V</M>
 is naturally the <E>ambient space</E> of <M>G</M>.
 
 However, as one may also consider subspaces of the given vector space over <E>subfields of the ground field of <M>V</M></E>,
-one cannot not just say that the set of elements of <M>G</M> of a given type <M>i</M>, is a subset of the set of
+one cannot just say that the set of elements of <M>G</M> of a given type <M>i</M>, is a subset of the set of
 elements of type <M>i</M> of <M>P</M>. Geometrically, this means that embeddings may be full or not, i.e. when a line
 of a Lie geometry is embedded into <M>P</M> as a line <M>l</M>, the embedding is full only if all projective points
 of <M>l</M> have a pre image in <M>G</M>. Embeddings of finite classical polar spaces are full, and indeed the

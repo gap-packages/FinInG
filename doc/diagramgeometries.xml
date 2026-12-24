@@ -107,7 +107,7 @@ of <A>l</A>.
 
 <ManSection>
 <Oper Name="Borelsubgroup" Arg="cg"/>
-<Returns>the Borel subgroup of de geometry <A>cg</A></Returns>
+<Returns>the Borel subgroup of the geometry <A>cg</A></Returns>
 <Description> 
 The Borel subgroup is equal to the stabilizer of a chamber. It corresponds to the intersection of all parabolic subgroups.
 </Description>
@@ -453,7 +453,7 @@ command uses the <Package>graphviz</Package> package which is
 available from http://www.graphviz.org. <P/>
 
 In case <Package>graphviz</Package> is not available on your system,
-you will get an friendly error message and a file <A>filename</A>.dot
+you will get a friendly error message and a file <A>filename</A>.dot
 will be written. You can then compile this file later or ask a friend
 to help you.
 
@@ -527,7 +527,7 @@ This
 command uses the <Package>graphviz</Package> package which is
 available from http://www.graphviz.org. 
 In case <Package>graphviz</Package> is not available on your system,
-you will get an friendly error message and a file <A>filename</A>.dot
+you will get a friendly error message and a file <A>filename</A>.dot
 will be written. You can then compile this file later or ask a friend
 to help you.
 An <M>E_6</M> geometry for comparison: on the left hand side we have the

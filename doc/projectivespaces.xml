@@ -36,7 +36,7 @@ vector spaces over finite fields. The elements of the projective space are all n
 So the projective points are the one-dimensional subspaces, the projective lines are the two-dimensional subspaces, and so on.
 From the axiomatic point of view, a projective space is a point-line geometry, 
 and has rank at least 2. But a projective line is obtained if we start with a two dimensional vector space. Starting with a
-one dimensional vector space yields a single projective point. Both examples are not a projective space in the axiomatic point of 
+one dimensional vector space yields a single projective point. Both examples are not a projective space from the axiomatic point of 
 view, but in <Package>FinInG</Package> they are considered as projective spaces.
 
 <ManSection>
@@ -441,7 +441,7 @@ also performs the checking.
 <Oper Name="Planes" Arg="v" Label="for an element of a projective space"/>
 <Oper Name="Solids" Arg="v" Label="for an element of a projective space"/>
 <Oper Name="Hyperplanes" Arg="v" Label="for an element of a projective space"/>
-<Returns>The elements of the incidence geometry of the according type. If <A>ps</A> is not given as an argument, it is deduced from <A>v</A> as its
+<Returns>The elements of the incidence geometry of the corresponding type. If <A>ps</A> is not given as an argument, it is deduced from <A>v</A> as its
 ambient geometry.
 </Returns>
 <Description>

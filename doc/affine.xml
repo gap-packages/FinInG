@@ -28,7 +28,7 @@ spaces in <Package>FinInG</Package>.
 <Section>
 <Heading>Affine spaces and basic operations</Heading>
 
-An <E>affine space</E> is a point-line incidence geometry, satisfying few well known axioms. 
+An <E>affine space</E> is a point-line incidence geometry, satisfying a few well known axioms. 
 An axiomatic treatment can e.g. be found in <Cite Key="VY65a"/> and <Cite Key="VY65b"/>. As 
 is the case with projective spaces, affine spaces are axiomatically point-line geometries,
 but may contain higher dimensional affine subspaces too. An affine space can also be described 
@@ -51,7 +51,7 @@ subspaces of the underlying vector space. Hence, the common representation of su
 <Display>v+S,</Display>
 where v is a vector and S is a subspace of a vector space.
 Equivalently one can also think of a subspace of an affine space as consisting of: (i) an affine point,
-representing the coset, and and (ii) a <Q>direction</Q>, which is an element of an <M>n-1</M>-dimensional
+representing the coset, and (ii) a <Q>direction</Q>, which is an element of an <M>n-1</M>-dimensional
 projective space, representing the hyperplane at infinity. In <Package>FinInG</Package>,
 we represent an <M>i</M>-dimensional subspace, <M>1 \leq i \leq n-1</M> as
 <Display>[v, mat]</Display>
@@ -193,7 +193,7 @@ An error message is produced when the projective space <A>ps</A> has no elements
 <Returns>true or false</Returns>
 <Description>
 Recall that for affine spaces, incidence is symmetrized containment, where the whole affine space is
-excluded as one of the arguments for the operation <F>IsIncident</F>, since they it is not considered 
+excluded as one of the arguments for the operation <F>IsIncident</F>, since it is not considered 
 as an element of the geometry, but the whole affine space is allowed as one of the arguments
 for <F>\in</F>. The method for <F>\*</F> is using <F>IsIncident</F>.
 <Example>
@@ -330,7 +330,7 @@ the collection).
 Recall from Section <Ref Sect="proj_enum"/> (<Q>Enumerating subspaces of a projective space</Q>,
  Chapter <Ref Chap="projective_spaces"/>), that an iterator allows us to 
 obtain elements from a collection one at a time in sequence, whereas
-an enumerator for a collection give us a way of picking out the i-th element.
+an enumerator for a collection gives us a way of picking out the i-th element.
 In <Package>FinInG</Package> we have enumerators and iterators for
 subspace collections of affine spaces.
 
@@ -573,7 +573,7 @@ of subspace collections.
 
 <ManSection>
 <Oper Name="VectorSpaceTransversal" Arg="space, mat"/>
-<Returns> a collection for representing a transversal of a subspaces of a vector space </Returns>
+<Returns> a collection for representing a transversal of a subspace of a vector space </Returns>
 <Description>
 <A>space</A> is a vector space <M>V</M> and <A>mat</A> is a matrix whose rows are a basis for a subspace
 <M>U</M> of <M>V</M>. A transversal for <M>U</M> in <M>V</M> is a set of coset representatives

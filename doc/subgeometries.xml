@@ -43,10 +43,10 @@ In this example, clearly, the set of elements of the induced subgeometry can, ma
 be considered as a subset of the set of elements of <M>S</M>. 
 
 <P/>The same considerations apply
-for classical polar spaces. These consideration have implications for the behaviour of
+for classical polar spaces. These considerations have implications for the behaviour of
 certain operations in  <Package>FinInG</Package>, e.g. when computing the span and meet of different elements.
 
-<P/>Using geometry morphisms, and more particular a
+<P/>Using geometry morphisms, and more particularly a
 function like <F>NaturalEmbeddingBySubField</F>, one can deal in an indirect way with subgeometries. 
 However, using <F>NaturalEmbeddingBySubField</F> is not flexible, and typical problems such as 
 considering a subgeometry determined by a user chosen frame and a subfield, cannot be handled
@@ -61,7 +61,7 @@ determined by the standard frame will be called <E>canonical</E>. Note that diff
 frames may determine the same subgeometry (over a fixed subfield). 
 <P/>
 For a given subfield <M>GF(q') \subset GF(q)</M>,
-the canonical subgeometry determined by the standard frame in <M>PG(n,q)</M> is mathematically spoken
+the canonical subgeometry determined by the standard frame in <M>PG(n,q)</M> is mathematically speaking
 the image of the <Package>FinInG</Package> geometry morphism <F>NaturalEmbeddingBySubField</F> of the
 projective space <M>PG(n,q')</M>. The coordinates of the points of the subgeometry will be exclusively
 over the subfield <M>GF(q')</M>, as are the coordinates of the vectors after normalizing defining
@@ -195,7 +195,7 @@ The ambient space of a subgeometry <A>sub</A> is the projective space <M>P</M>.
 <Returns>a set of projective points</Returns>
 <Description>
 This attribute returns a frame of the ambient space of <A>sub</A> defining it. Note that different frames
-might define the same subgeometry, but the frame used to constructed <A>sub</A> is stored at construction,
+might define the same subgeometry, but the frame used to construct <A>sub</A> is stored at construction,
 and it is exactly this stored object that is returned by this attribute. The returned object is a set
 of points, and it is also a set in the GAP sense, i.e. an ordered list without duplicates.
 <Example>

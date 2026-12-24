@@ -44,7 +44,7 @@ of another. The reason for this is that there are many ways one can
 do this embedding, even though we may dispense with this choice when we
 are working mathematically. So to avoid ambiguity, we stipulate that
 one should construct the embedding explicitly. How this is done will
-be described this chapter.
+be described in this chapter.
 <P/>
 Suppose that <M>S</M> and <M>S'</M> are two incidence geometries.
 A <E>geometry morphism</E> from <M>S</M> to <M>S'</M> is defined to be a map
@@ -63,7 +63,7 @@ of <M>S</M> into the collineation group of <M>S'</M>. Such a map will be called 
 and <Package>FinInG</Package> can provide these maps for some of the geometry morphisms.
 <P/>
 Note that quite some technicalities are needed in the implementation of some geometry morphisms.
-This chapters deals only with the user interface. Some low level functions for geometry morphisms
+This chapter deals only with the user interface. Some low level functions for geometry morphisms
 are described in Appendix <Ref Chap="morphisms_app"/>.
 
 <Section>
@@ -74,7 +74,7 @@ are described in Appendix <Ref Chap="morphisms_app"/>.
 <Description>
 The category <C>IsGeometryMorphism</C> represents a special object
 in <Package>FinInG</Package> which carries attributes and the given element
-map. The element map is given as a <C>IsGeneralMapping</C>, and so has a source
+map. The element map is given as an <C>IsGeneralMapping</C>, and so has a source
 and range.
 <Example>
 <#Include SYSTEM "../examples/include/morphisms_filters.include"> 
@@ -92,7 +92,7 @@ morphisms, as well as the overload operator <C>\^</C>.
 <Description>
 The argument <A>f</A> is a geometry morphism. If <A>f</A> comes equipped with
 a natural intertwiner from an automorphism group of the source of <A>f</A> to
-the automorphism group to the image of <A>f</A>, then the user may is able
+the automorphism group of the image of <A>f</A>, then the user is able
 to obtain the intertwiner by calling this operation (see the individual geometry
 morphism constructions).
 For most geometry morphisms, there is also an accompanying intertwiner for
@@ -108,7 +108,7 @@ automorphism <M>g</M> of <M>S</M>, we have
 <Alt Only="HTML noMathJax"><Display>f(p&lt;sup>g&lt;/sup>)=f(p)&lt;sup>&#966;(g)&lt;/sup>.</Display></Alt>
 There is no method to compute an intertwiner for a given
 geometry morphism, the attribute is or is not set during the construction of the geometry
-morphism, depending whether the Source and Range of the morphism have the appropriate
+morphism, depending on whether the Source and Range of the morphism have the appropriate
 automorphism group known as an attribute. When this condition is not satisfied, the 
 user is expected to call the appropriate automorphism groups, so that they are computed, 
 and to recompute the geometry morphism (which will not cost a lot of computation time then). This will make
@@ -168,7 +168,7 @@ The bare essential of the Klein correspondence is the so-called Plücker map.
 <ManSection>
 <Oper Name="PluckerCoordinates" Arg="line"/>
 <Description>
-This operation takes a line of &pg3q; as argument. It returns the plucker coordinates of the argument as list of finite
+This operation takes a line of &pg3q; as argument. It returns the plucker coordinates of the argument as a list of finite
 field elements. The returned list can be used in operations as <F>vector spaceToElement</F>, and represents a point of the hyperbolic
 quadric in &pg5q; with equation <Alt Only="HTML MathJax"><M>X_0X_5+X_1X_4+X_2X_3 = 0</M></Alt>
 <Alt Not="HTML"><M>X_0X_5+X_1X_4+X_2X_3 = 0</M></Alt>
@@ -187,7 +187,7 @@ quadric in &pg5q; with equation <Alt Only="HTML MathJax"><M>X_0X_5+X_1X_4+X_2X_3
 <Returns>a geometry morphism</Returns>
 <Description>
 The argument <A>f</A> is a finite field, the argument <A>q</A> is a prime power.
-The first an the third version use <K>true</K> as value for <A>boolean</A>.
+The first and the third version use <K>true</K> as value for <A>boolean</A>.
 When using <K>true</K> as value for the boolean, the intertwiner is computed.
 This variant of the operation <F>KleinCorrespondence</F> has always as ambient geometry of
 its range the hyperbolic quadric &qplus5q;
@@ -256,7 +256,7 @@ The first version requires two arguments: either the symplectic or parabolic
 quadrangle, in any order, and defined by any suitable bilinear/quadratic and bilinear form; or the
 elliptic or hermitian quadrangle (in dimension <M>3</M>), in any order, and defined by any suitable
 bilinear/quadratic and hermitian form. In all cases the generalised quadrangles may be the standard
-one provided by the package <Package>FinInG</Package>. <P/>
+ones provided by the package <Package>FinInG</Package>. <P/>
 
 The third version requires only one argument, either &w3q;, &q4q;,
 &qmin5q;, or &h3q2;,
@@ -274,7 +274,7 @@ that is not equipped with an intertwiner.<P/>
 </ManSection>
 
 The combination of the isomorphism of the GQs &w3q;, &q4q; when <M>q</M> is even
-and the duality between the same GQs, yields a duality from each of these GQs itself. The operation
+and the duality between the same GQs, yields a duality from each of these GQs to itself. The operation
 <F>SelfDuality</F> implements this combination.
 
 <ManSection>
@@ -308,7 +308,7 @@ space of higher dimension over a subfield through so-called field reduction.
 <Oper Name="NaturalEmbeddingBySubspace" Arg="geom1, geom2, v"/>
 <Returns>a geometry morphism</Returns>
 <Description>
-The arguments <A>geom1</A> and <A>geom2</A> are both projective spaces, and <A>v</A> is an element of a geom2.
+The arguments <A>geom1</A> and <A>geom2</A> are both projective spaces, and <A>v</A> is an element of geom2.
 This function returns a geometry morphism representing the natural embedding of <A>geom1</A>
 into <A>geom2</A> as the subspace <A>v</A>. Hence <A>geom1</A> and <A>v</A> must
 be equivalent as geometries. An Intertwiner is not implemented for this geometry morphism.
@@ -395,7 +395,7 @@ homography group of <A>geom1</A> and as range a subgroup of the homography group
 of the appropriate dimension over <A>f2</A>.
 Notice in the example below the difference of a factor 2 in the orders of the group, 
 which comes of course from restricting the homomorphism to the homography group, which 
-differs a factor 2 from the collineation group of the projective line, that has an extra
+differs by a factor 2 from the collineation group of the projective line, that has an extra
 automorphism of order two, corresponding with the Frobenius automorphism.
 <Example>
 <#Include SYSTEM "../examples/include/morphisms_fieldreducproj.include"> 
@@ -412,7 +412,7 @@ automorphism of order two, corresponding with the Frobenius automorphism.
 <Oper Name="NaturalEmbeddingBySubspace" Arg="geom1, geom2, v" Label="for two polar spaces and a subspace"/>
 <Returns>a geometry morphism</Returns>
 <Description>
-The arguments <A>geom1</A> and <A>geom2</A> both polar spaces, and <A>v</A> is an element of a projective space.
+The arguments <A>geom1</A> and <A>geom2</A> are both polar spaces, and <A>v</A> is an element of a projective space.
 This function returns a geometry morphism representing the natural embedding of <A>geom1</A>
 into the intersection of <A>geom2</A> and <A>v</A>. Hence the intersection of <A>geom2</A> and <A>v</A>
 must induce a polar space of the same type as <A>geom1</A> in <A>v</A>. This operation performs all necessary checks.
@@ -670,7 +670,7 @@ subspace of <A>ps</A>. In the case that <A>ps</A> is a projective space,
 the geometry of subspaces containing <A>v</A> is a projective space
 of lower dimension over the same base field, and this operation returns the
 corresponding geometry morphism. In the case that <A>ps</A> is a polar space,
-the geometry of elements pf <A>ps</A> containing <A>v</A> is a polar space
+the geometry of elements of <A>ps</A> containing <A>v</A> is a polar space
 of lower rank and of the same type over the same base field, and this operation
 returns the corresponding geometry morphism.
 It is checked whether <A>v</A> is a subspace of <A>ps</A>,

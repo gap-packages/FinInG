@@ -94,7 +94,7 @@ belong to <C>IsDesarguesianPlane</C>.
 <Description>
 <C>IsClassicalGQ</C> is declared as a subcategory of <C>IsGeneralisedQuadrangle</C> and 
 <C>IsClassicalPolarSpace</C>. All classical polar spaces of rank 2 belong to <C>IsClassicalGQ</C>.
-<C>IsElationGQ</C> is declared as subcategory of <C>IsGeneralisedQuadrangle</C>. Elation GQs will be 
+<C>IsElationGQ</C> is declared as a subcategory of <C>IsGeneralisedQuadrangle</C>. Elation GQs will be 
 discussed in detail in Section <Ref Sect="EGQ"/>
 <Example>
 <#Include SYSTEM "../examples/include/gpolygons_categories1.include">
@@ -105,7 +105,7 @@ discussed in detail in Section <Ref Sect="EGQ"/>
 <ManSection>
 <Filt Name="IsClassicalGeneralisedHexagon" Type="Category"/>
 <Description>
-<C>IsClassicalGeneralisedHexagon</C> is declared as subcategory of <C>IsGeneralisedHexagon</C> and <C>IsLieGeometry</C>.
+<C>IsClassicalGeneralisedHexagon</C> is declared as a subcategory of <C>IsGeneralisedHexagon</C> and <C>IsLieGeometry</C>.
 The so called classical generalised hexagons are the hexagons that come from the triality of the hyperbolic quadric 
 &qplus7q;.
 The Split Cayley hexagon is embedded in the parabolic quadric &q6q;,
@@ -177,7 +177,7 @@ the incidence. The second version of <F>GeneralisedPolygonByElements</F> acts as
 uses <A>grp</A> and <A>act</A> to construct the incidence graph in a more efficient way, so
 if <A>grp</A> is a non trivial group, the construction of the graph will
 be faster. This operation can typically be used to construct generalised polygons from objects that are available
-in <Package>FinInG</Package>. This difference in time is shown in the first two examples. The third examples
+in <Package>FinInG</Package>. This difference in time is shown in the first two examples. The third example
 shows the construction of the generalised quadrangle
 <Alt Only="HTML MathJax"><M>T_2(O)</M></Alt><Alt Not="HTML"><M>T_2(O)</M></Alt><Alt Only="HTML noMathJax">T&lt;sub>2&lt;/sub>(O)</Alt>.
 <Example>
@@ -271,7 +271,7 @@ incidence graph, the latter being computed by the package <Package>GRAPE</Packag
 The collineation groups computed for classical generalised quadrangles and classical 
 generalised hexagons are collineation groups in the sense of <Package>FinInG</Package>, and
 come equipped with a NiceMonomorphism. The collineation groups computed in all other cases 
-are permutations groups, acting on the vertices of the underlying incidence graph.<P/>
+are permutation groups, acting on the vertices of the underlying incidence graph.<P/>
 Note that the computation of the automorphism group of the underlying graph can be time
 consuming, also if the complete collineation group of the generalised polygon has been
 used as an argument in e.g. <F>GeneralisedPolygonByElements</F>.<P/>
@@ -285,13 +285,13 @@ using different objects.
 <Example>
 <#Include SYSTEM "../examples/include/gpolygons_collineationgroup2.include">
 </Example>
-In the third example, the use of an precomputed automorphism group is illustrated. It speeds up
+In the third example, the use of a precomputed automorphism group is illustrated. It speeds up
 the construction of the underlying graph and the computation of the automorphism group of the
 underlying graph. However, as is also illustrated in the example, despite that the precomputed
 automorphism group of the generalised polygon is actually the full collineation group, still some
 time is needed to compute the automorphism group of the underlying graph. The timings after both
 <F>CollineationGroup</F> commands are wrong. This is because <Package>GRAPE</Package> relies on
-an external binary to computed the automorphism group of a graph. The generalised quadrangle in this example
+an external binary to compute the automorphism group of a graph. The generalised quadrangle in this example
 is known as <Alt Only="HTML MathJax"><M>T_2^*(O)</M></Alt><Alt Not="HTML"><M>T_2^*(O)</M></Alt><Alt Only="HTML noMathJax">T&lt;sub>2&lt;/sub>&lt;sup>*&lt;/sup>(O)</Alt>.
 <Example>
 <#Include SYSTEM "../examples/include/gpolygons_collineationgroup3.include">
@@ -306,7 +306,7 @@ is known as <Alt Only="HTML MathJax"><M>T_2^*(O)</M></Alt><Alt Not="HTML"><M>T_2
 <A>group</A> is a collineation group of a generalised polygon, computed using
 <F>CollineationGroup</F>. The collineation group of classical generalised polygons
 will be a collineation group in the sense of <Package>FinInG</Package>. The natural action
-is <F>OnProjectiveSubspaces</F>. The collineation group of any other generalised polygons
+is <F>OnProjectiveSubspaces</F>. The collineation group of any other generalised polygon
 will be a permutation group. The result of <F>CollineationAction</F> for such a group
 is a function with input a pair <A>(x,g)</A> where <A>x</A> is an element of
 the generalised polygon, and <A>g</A> is a collineation of the generalised polygon,
@@ -362,7 +362,7 @@ and <F>Lines</F> are the usual shortcuts.
 <Returns>a number</Returns>
 <Description>
 <A>els</A> is a collection of elements of a generalised polygon. This operation returns
-the number of element in <A>els</A>.
+the number of elements in <A>els</A>.
 </Description>
 </ManSection>
 
@@ -390,7 +390,7 @@ can be used.
 <Returns>true or false</Returns>
 <Description>
 Let <A>v</A> and <A>w</A> be two elements of a generalised polygon. It is checked if
-the ambient geometry of the two elements are identical, and true is returned if and only if
+the ambient geometries of the two elements are identical, and true is returned if and only if
 the two elements are incident in their ambient geometry.
 </Description>
 </ManSection>
@@ -401,9 +401,9 @@ the two elements are incident in their ambient geometry.
 <Description>
 Let <A>v</A> and <A>w</A> be two elements of a generalised polygon. It is checked if
 the ambient geometries of the two elements are identical, and if the two elements are points.
-If <A>v</A> and <A>w</A> are incidence with a common line, this line is returned. Otherwise
+If <A>v</A> and <A>w</A> are incident with a common line, this line is returned. Otherwise
 <K>fail</K> is returned. For generalised polygons constructed with <C>GeneralisedPolygonByBlocks</C>,
-<C>GeneralisedPolygonByElements</C> an <C>GeneralisedPolygonByInidenceMatrix</C>, the underlying graph
+<C>GeneralisedPolygonByElements</C> and <C>GeneralisedPolygonByInidenceMatrix</C>, the underlying graph
 is used. Note that the behaviour of <F>Span</F> is different for elements of
 generalised polygons that belong to <C>IsLieGeometry</C>, see <Ref Label="liespan"/>.
 <Example>
@@ -418,9 +418,9 @@ generalised polygons that belong to <C>IsLieGeometry</C>, see <Ref Label="liespa
 <Description>
 Let <A>v</A> and <A>w</A> be two elements of a generalised polygon. It is checked if
 the ambient geometries of the two elements are identical, and if the two elements are lines.
-If <A>v</A> and <A>w</A> are incidence with a common point, this point is returned. Otherwise
+If <A>v</A> and <A>w</A> are incident with a common point, this point is returned. Otherwise
 <K>fail</K> is returned. For generalised polygons constructed with <C>GeneralisedPolygonByBlocks</C>,
-<C>GeneralisedPolygonByElements</C> an <C>GeneralisedPolygonByInidenceMatrix</C>, the underlying graph
+<C>GeneralisedPolygonByElements</C> and <C>GeneralisedPolygonByInidenceMatrix</C>, the underlying graph
 is used. Note that the behavior of <F>Meet</F> is different for elements of
 generalised polygons that belong to <C>IsLieGeometry</C>, see <Ref Label="liemeet"/>
 <Example>
@@ -454,7 +454,7 @@ are the usual shortcuts to <F>ShadowOfElement</F> with <A>j</A> respectively equ
 <Returns>a number</Returns>
 <Description>
 Let <A>v</A> and <A>w</A> be two elements of a generalised polygon. It is checked if
-the ambient geometry of the two elements are identical, and the distance between the two
+the ambient geometries of the two elements are identical, and the distance between the two
 elements in the incidence graph of their ambient geometry is returned.
 <Example>
 <#Include SYSTEM "../examples/include/gpolygons_distance.include">
@@ -502,8 +502,8 @@ types of trialities, for some of them the absolute geometry is degenerate.<P/>
 The triality used in <Package>FinInG</Package> to construct the classical generalised hexagons is fixed. It is
 described explicitly in <Cite Key="HVM"/>. To describe the triality, a trilinear form expressing the incidence
 between <M>i</M>-points of <M>\Omega(7,q)</M> is used. Given the fact that, because of the existence of a triality,
-the role of the 0, 1 and 2 points are the same, each of the 1 and 2 points can be labelled the same way as the 0-points,
-which are effectively labelled by 8-tuples <M>(x_0,\ldots,x_7) \in V(8,q)=V</M> where each 8-tuples represents a projective point
+the roles of the 0, 1 and 2 points are the same, each of the 1 and 2 points can be labelled the same way as the 0-points,
+which are effectively labelled by 8-tuples <M>(x_0,\ldots,x_7) \in V(8,q)=V</M> where each 8-tuple represents a projective point
 of &qplus7q;.<P/>
 Consider the hyperbolic quadric determined by the quadratic form
 <Alt Not="HTML"><M>X_0X_4+X_1X_5+X_2X_6+X_3X_7</M></Alt>
@@ -592,7 +592,7 @@ the split Cayley hexagon, obtained by the triality with <M>\sigma=1</M>, is cont
 <Alt Only="HTML noMathJax">X&lt;sub>3&lt;/sub> + X&lt;sub>7&lt;/sub></Alt>, which intersects
 the hyperbolic quadric in the parabolic quadric &q6q;.
 The points of the split Cayley hexagon are the points of &q6q;.<P/>
-This above description of the triality and the associated generalised hexagons, contains sufficient analytical information
+The above description of the triality and the associated generalised hexagons, contains sufficient analytical information
 to implement the split Cayley hexagon and the twisted triality hexagon in an efficient way. The user is allowed to choose
 a representation for the ambient polar space. For <Alt Not="HTML"><M>q=2^h</M></Alt><Alt Only="HTML MathJax"><M>q=2^h</M></Alt>
 <Alt Only="HTML noMathJax">q=2&lt;sup>h&lt;/sup></Alt>
@@ -787,7 +787,7 @@ sense of <Package>FinInG</Package>, i.e. all generic operations described in Sec
 <Filt Name="IsEGQByKantorFamily" Type="Category"/>
 <Filt Name="IsElementOfKantorFamily" Type="Category"/>
 <Description>
-<C>IsEGQByKantorFamily</C> is a subcategory of <C>IsElationGQ</C>. It contains all elations generalised quadrangles
+<C>IsEGQByKantorFamily</C> is a subcategory of <C>IsElationGQ</C>. It contains all elation generalised quadrangles
 that are constructed from a Kantor family. <C>IsElementOfKantorFamily</C> is a subcategory of <C>IsElementOfGeneralisedPolygon</C>.
 It contains the elements from generalised quadrangles in the category <C>IsEGQByKantorFamily</C>.
 </Description>
@@ -860,7 +860,7 @@ generalised quadrangle constructed from a Kantor family, the attribute <F>Collin
 <Heading>Kantor families, q-clans, and elation generalised quadrangles</Heading>
 
 Let <Alt Only="HTML MathJax"><M>C=\{A_i: i=1 \ldots q\}</M></Alt><Alt Not="HTML"><M>C=\{A_i: i=1 \ldots q\}</M></Alt><Alt Only="HTML noMathJax">C = {A&lt;sub>i&lt;/sub>: i=1 ... q}</Alt>
- be a set of <M>q</M> distinct upper triangle <M>2 \times 2</M> 
+ be a set of <M>q</M> distinct upper triangular <M>2 \times 2</M> 
 matrices over the finite field &gfq;. Then <M>C</M> is called a <E>q-clan</E> if 
 <Alt Only="HTML MathJax"><M>A_r - A_t</M></Alt><Alt Not="HTML"><M>A_r - A_t</M></Alt><Alt Only="HTML noMathJax">A&lt;sub>r&lt;/sub> - A&lt;sub>t&lt;/sub></Alt>
 is anisotropic for <M>r \neq t</M>.<P/> Define 
@@ -895,10 +895,10 @@ Define <Alt Only="HTML MathJax"><M>J=\{A(i):i=1\ldots q\} \cup \{A(\infty)\}</M>
 <Alt Only="HTML MathJax"><M>J^*=\{A^*(i):i=1\ldots q\} \cup \{A^*(\infty)\}</M></Alt>
 <Alt Not="HTML"><M>J^*=\{A^*(i):i=1\ldots q\} \cup \{A^*(\infty)\}</M></Alt>
 <Alt Only="HTML noMathJax">J&lt;sup>*&lt;/sup> = {A&lt;sup>*&lt;/sup>(i): i= 1 ... q} &#8746; {A&lt;sup>*&lt;/sup>(&#8734;)}</Alt><P/>
-A combination of results of Payne and Kantor yield the famous theorem that <Alt Only="HTML MathJax">(J,J^*)</Alt><Alt Not="HTML">(J,J^*)</Alt>
+A combination of results of Payne and Kantor yields the famous theorem that <Alt Only="HTML MathJax">(J,J^*)</Alt><Alt Not="HTML">(J,J^*)</Alt>
 <Alt Only="HTML noMathJax">(J,J&lt;sup>*&lt;/sup>)</Alt> is a Kantor family in <M>G</M> if and only if <M>C</M> is a q-clan. 
 <Package>FinInG</Package> provides functionality to construct q-clans and to construct the corresponding Kantor family.
-As such, elation generalised quadrangles can directly constructed from q-clans.
+As such, elation generalised quadrangles can directly be constructed from q-clans.
 </Subsection>
 
 <ManSection>
@@ -973,24 +973,24 @@ selecting points and lines from the symplectic space &w5q;. This construction is
 Consider the symplectic polar space &w5q; and choose a point <M>P \in W(5,q)</M>. Its tangent space is
 a <M>4</M>-dimensional space <M>F</M>. Embed &w3q; in a solid of <M>F</M> not on the point <M>p</M>, and 
 let <M>L</M> be the set of BLT lines. Each line spans with <M>p</M> a plane of &w5q;, call these <M>q</M> planes
-the <E>BLT-planes</E>. Now we can define the points an lines of the elation generalised quadrangle as follows.<P/>
+the <E>BLT-planes</E>. Now we can define the points and lines of the elation generalised quadrangle as follows.<P/>
 Points of type (i) are the points of <M>W(5,q) \setminus F</M>, points of type (ii) are the lines of each BLT-plane
 not on <M>p</M> and the unique point of type (iii) is the point <M>p</M>. Lines of type (a) are the
 planes of &w5q; meeting a BLT-plane in a line. Note that no plane of &w5q; meeting two BLT planes in a
 line can exist. Lines of type (b) are the BLT-planes. Incidence is the natural incidence (so the incidence inherited)
-from the polar space &w5q;, and this geometry is a elation generalised quadrangle with base-point <M>p</M> and
+from the polar space &w5q;, and this geometry is an elation generalised quadrangle with base-point <M>p</M> and
 of order <Alt Only="HTML noMathJax">(q&lt;sup>2&lt;/sup>,q)</Alt><Alt Only="HTML MathJax"><M>(q^2,q)</M></Alt>
 <Alt Not="HTML"><M>(q^2,q)</M></Alt>.<P/>
 <Package>FinInG</Package> provides functions to construct elation generalised quadrangles using this model from
 BLT-sets, and provides a function to compute a BLT set from a q-clan directly. The advantage of constructing 
-a elation generalised from elements of Lie geometries is the availability of the underlying projective groups and
+an elation generalised quadrangle from elements of Lie geometries is the availability of the underlying projective groups and
 their action on elements of Lie geometries. 
 </Subsection>
 
 <ManSection>
 <Filt Name="IsEGQByBLTSet" Type="Category"/>
 <Description>
-<C>IsEGQByBLTSet</C> is a subcategory of <C>IsElationGQ</C>. It contains all elations generalised quadrangles
+<C>IsEGQByBLTSet</C> is a subcategory of <C>IsElationGQ</C>. It contains all elation generalised quadrangles
 that are constructed from a BLT set. 
 </Description>
 </ManSection>
@@ -1061,7 +1061,7 @@ object to construct elements of <A>egq</A>. The example also demonstrates the us
 For an elation generalised quadrangle in the category <C>IsEGQByBLTSet</C> (constructed from a BLT set), 
 the planes of the polar space &w5q;, as described in the introduction, determine the generalised quadrangle
 completely. The setwise stabiliser of these planes in the collineation group of &w5q; is a subgroup of the
-completely collineation group of the elation generalised quadrangle, and can be computed much faster than the 
+complete collineation group of the elation generalised quadrangle, and can be computed much faster than the 
 complete collineation group. This attribute returns this setwise stabiliser. The returned group is equipped
 with the <F>CollineationACtion</F> attribute. If <F>CollineationSubgroup</F> is computed, this group will be used
 instead of the elation group to compute the incidence graph.
